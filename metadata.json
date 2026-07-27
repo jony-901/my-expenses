@@ -1,0 +1,6 @@
+{
+  "name": "হিসাব-কিতাব - ডেইলি এক্সপেন্স ট্র্যাকার & এআই অ্যাসিস্ট্যান্ট",
+  "description": "বাংলাদেশে ব্যবহৃত সহজ ও স্মার্ট ডেইলি এক্সপেন্স ট্র্যাকার, বাজেট এনালিসিস ও Gemini AI স্মার্ট রসিদ স্ক্যানার ও ফাইনান্সিয়াল অ্যাডভাইজার।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

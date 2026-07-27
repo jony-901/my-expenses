@@ -1,0 +1,29 @@
+{
+  "entities": {
+    "expenses": {
+      "title": "Expense",
+      "description": "User expense records",
+      "type": "document",
+      "instance": {
+        "amount": 250,
+        "category": "FOOD",
+        "date": "2026-07-27",
+        "month": "2026-07",
+        "note": "দুপুরের খাবার",
+        "payment": "ক্যাশ",
+        "createdAt": 1722000000000,
+        "userId": "anonymous"
+      }
+    },
+    "budgets": {
+      "title": "Budget",
+      "description": "Monthly budget targets",
+      "type": "document",
+      "instance": {
+        "month": "2026-07",
+        "amount": 15000,
+        "userId": "anonymous"
+      }
+    }
+  }
+}
